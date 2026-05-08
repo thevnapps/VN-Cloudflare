@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="VN MOD APK - Professional video editing with AI effects, cinematic transitions, and premium tools for creators." />
+    <meta name="keywords" content="VN MOD APK, Video Editor, Professional Editing" />
+
+    <title>VN MOD APK - Professional Video Editing Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect width="28" height="28" rx="8" fill="url(#grad)" />
+                        <path d="M10 18L18 14L10 10V18Z" fill="white" />
+                        <defs>
+                            <linearGradient id="grad" x1="0" y1="0" x2="28" y2="28">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>VN Studio</span>
+                </div>
+
+                <nav id="navMenu" class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#versions" class="nav-link">Versions</a>
+                    <a href="#download" class="nav-link">Download</a>
+                </nav>
+
+                <button class="menu-btn" id="menuBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">✨ Powered by Advanced AI</div>
+
+                <h1 class="hero-title">
+                    Create Stunning <span class="gradient-text">Videos Effortlessly</span>
+                </h1>
+
+                <p class="hero-description">
+                    Professional-grade video editing with AI-powered effects, cinematic transitions, and premium tools.
+                    All in one beautiful app.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary"
+                        onclick="document.getElementById('download').scrollIntoView({behavior: 'smooth'})">
+                        <span>Get Started</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M3 10h14M10 3l7 7-7 7" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary">Watch Demo</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">10M+</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">4.9★</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Effects</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="phone-frame">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=500&auto=format&fit=crop"
+                        alt="VN Editor">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features</h2>
+                <p>Everything you need for professional video creation</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M8 4h16c2.2 0 4 1.8 4 4v16c0 2.2-1.8 4-4 4H8c-2.2 0-4-1.8-4-4V8c0-2.2 1.8-4 4-4z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M13 16l6-4v8l-6-4z" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>AI Effects Engine</h3>
+                    <p>Intelligent effects that adapt to your content automatically</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" />
+                            <path d="M16 10v12M10 16h12" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Cinematic Transitions</h3>
+                    <p>Professional transitions with 60+ preset styles</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M4 12h24M4 20h24" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>4K & 8K Support</h3>
+                    <p>Export in ultra-high resolution formats</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M4 8h24c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V10c0-1.1.9-2 2-2z"
+                                stroke="currentColor" stroke-width="2" />
+                            <circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Color Grading</h3>
+                    <p>Professional color correction and grading tools</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M4 8c0-2.2 1.8-4 4-4h16c2.2 0 4 1.8 4 4v16c0 2.2-1.8 4-4 4H8c-2.2 0-4-1.8-4-4V8z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M10 16l3-2 3 4 4-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Stock Library</h3>
+                    <p>Access to millions of stock videos, music & images</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2C8.3 2 2 8.3 2 16s6.3 14 14 14 14-6.3 14-14S23.7 2 16 2z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M16 8v8l6 3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Real-time Preview</h3>
+                    <p>See changes instantly as you edit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Versions Section -->
+    <section class="versions" id="versions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Edition</h2>
+                <p>Select the perfect plan for your creative journey</p>
+            </div>
+
+            <div class="versions-grid">
+                <div class="version-card">
+                    <div class="version-header">
+                        <h3>Starter</h3>
+                        <div class="price">Free</div>
+                    </div>
+                    <ul class="version-features">
+                        <li>✓ Basic editing tools</li>
+                        <li>✓ 20+ effects</li>
+                        <li>✓ 1080p export</li>
+                        <li>✓ Community support</li>
+                    </ul>
+                    <button class="btn btn-secondary">Get Free</button>
+                </div>
+
+                <div class="version-card featured">
+                    <div class="version-badge">Most Popular</div>
+                    <div class="version-header">
+                        <h3>Pro</h3>
+                        <div class="price">$4.99<span>/month</span></div>
+                    </div>
+                    <ul class="version-features">
+                        <li>✓ All Starter features</li>
+                        <li>✓ 200+ premium effects</li>
+                        <li>✓ 4K export</li>
+                        <li>✓ AI-powered tools</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <button class="btn btn-primary">Upgrade Now</button>
+                </div>
+
+                <div class="version-card">
+                    <div class="version-header">
+                        <h3>Studio</h3>
+                        <div class="price">$9.99<span>/month</span></div>
+                    </div>
+                    <ul class="version-features">
+                        <li>✓ All Pro features</li>
+                        <li>✓ 8K export</li>
+                        <li>✓ Cloud storage</li>
+                        <li>✓ Team collaboration</li>
+                        <li>✓ Advanced AI</li>
+                    </ul>
+                    <button class="btn btn-secondary">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download" id="download">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-image">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=500&auto=format&fit=crop"
+                        alt="Girl creating video content">
+                </div>
+
+                <div class="download-text">
+                    <h2>Ready to Create?</h2>
+                    <p>Download VN MOD APK now and unlock your creative potential</p>
+                    <div class="download-buttons">
+                        <a href="https://thevnapps.com/" class="btn btn-primary btn-large">
+                            <span>Download VN APK Now</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2v12M4 10l6 6 6-6" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <button class="btn btn-secondary btn-large">Check System Requirements</button>
+                    </div>
+
+                    <div class="download-info">
+                        <div class="info-item">
+                            <div class="info-number">2.5GB</div>
+                            <div class="info-text">File Size</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-number">Android 8.0+</div>
+                            <div class="info-text">Requirement</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-number">v2026.1</div>
+                            <div class="info-text">Latest Version</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Loved by Creators</h2>
+                <p>Join thousands of creators making amazing content</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+                            alt="Creator Sarah">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"VN Studio completely transformed my content creation process. The AI effects are
+                            incredible!"</p>
+                        <h4>Sarah Chen</h4>
+                        <span>Content Creator</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400&auto=format&fit=crop"
+                            alt="Creator Emma">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The most intuitive video editor I've ever used. Perfect for both beginners and
+                            professionals."</p>
+                        <h4>Emma Williams</h4>
+                        <span>Digital Creator</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop"
+                            alt="Creator Lisa">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"I produce 5-10 videos per week now. VN Studio saved me hours of editing time every single
+                            day."</p>
+                        <h4>Lisa Martinez</h4>
+                        <span>Video Producer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>VN Studio</h4>
+                    <p>Professional video editing made simple</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#versions">Versions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VN Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+<div class="service-card">
+    <div class="icon">🎞️</div>
+    <h3>Timeline Editing</h3>
+    <p>Edit videos with precision using multi-layer timeline editing and advanced controls.</p>
+</div>
+
+<div class="service-card">
+    <div class="icon">🔥</div>
+    <h3>Premium Effects</h3>
+    <p>Use cinematic filters, transitions, overlays, and animations to upgrade every project.</p>
+</div>
+
+<div class="service-card">
+    <div class="icon">⚡</div>
+    <h3>Fast Rendering</h3>
+    <p>Export videos quickly with optimized performance and smooth rendering technology.</p>
+</div>
+
+<div class="service-card">
+    <div class="icon">🎵</div>
+    <h3>Audio Control</h3>
+    <p>Add voiceovers, soundtracks, and synchronized audio effects professionally.</p>
+</div>
+
+<div class="service-card">
+    <div class="icon">🎨</div>
+    <h3>Creative Filters</h3>
+    <p>Apply aesthetic presets and cinematic visual enhancements instantly.</p>
+</div>
+
+<div class="service-card">
+    <div class="icon">📱</div>
+    <h3>Cross Platform</h3>
+    <p>Use VN Video Editor on Android, Windows, iOS, and macOS devices.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?q=80&w=1200&auto=format&fit=crop"
+                alt="Editing Setup">
+        </div>
+
+        <div class="about-content">
+
+            <span class="small-heading">Why VN MOD APK?</span>
+
+            <h2>
+                Built For Modern Creators & Digital Editors
+            </h2>
+
+            <p>
+                VN MOD APK is one of the most trusted video editing applications among vloggers, YouTubers,
+                filmmakers, and social media creators. It combines simplicity with powerful editing features to
+                deliver a seamless creative workflow.
+            </p>
+
+            <p>
+                The application includes premium unlocked tools such as no watermark exports, AI transitions,
+                advanced keyframe controls, speed ramping, cinematic color grading, and HD video exporting.
+            </p>
+
+            <div class="feature-list">
+                <div>✔ 4K Export Support</div>
+                <div>✔ Motion Graphics Tools</div>
+                <div>✔ Smooth Transition Library</div>
+                <div>✔ Premium Features Unlocked</div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="download-section" id="download">
+    <div class="container">
+
+        <div class="section-heading center">
+            <span>Optimized Device Versions</span>
+            <h2>Download VN MOD APK Anywhere</h2>
+        </div>
+
+        <div class="download-grid">
+
+            <a href="https://thevnapps.com/" class="download-card">
+                <h3>Main Website</h3>
+                <p>Get the newest VN MOD APK updates and tutorials.</p>
+            </a>
+
+            <a href="https://thevnapps.com/vn-for-pc/" class="download-card">
+                <h3>VN For PC</h3>
+                <p>Professional editing workspace for Windows users.</p>
+            </a>
+
+            <a href="https://thevnapps.com/vn-for-ios/" class="download-card">
+                <h3>VN For iOS</h3>
+                <p>Create stunning videos on iPhone and iPad devices.</p>
+            </a>
+
+            <a href="https://thevnapps.com/vn-for-mac/" class="download-card">
+                <h3>VN For Mac</h3>
+                <p>Advanced editing workflow for macOS creators.</p>
+            </a>
+
+            <a href="https://thevnapps.com/old-versions/" class="download-card">
+                <h3>Old Versions</h3>
+                <p>Access older VN APK builds for compatibility needs.</p>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-container">
+
+        <h2>VN MOD APK</h2>
+
+        <p>
+            Creative video editing platform for creators, influencers, and filmmakers.
+        </p>
+
+        <div class="footer-links">
+            <a href="https://thevnapps.com/">Website</a>
+            <a href="https://thevnapps.com/vn-for-pc/">PC</a>
+            <a href="https://thevnapps.com/vn-for-ios/">iOS</a>
+            <a href="https://thevnapps.com/vn-for-mac/">Mac</a>
+        </div>
+
+        <span>© 2026 VN MOD APK. Modern Creative Platform.</span>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
